@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBridge | Quality Education SDG 4</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i> EduBridge
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#find-tutor">Find a Tutor</a></li>
+            <li><a href="#resources">Resources</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Education is a Shared Responsibility</h1>
+            <p>Connect with local students for peer-to-peer learning and find free study centers.</p>
+            <button onclick="scrollToSection('find-tutor')">Find a Peer Tutor</button>
+        </div>
+    </header>
+
+    <!-- Main Application Area -->
+    <main>
+        
+        <!-- Find a Tutor Section -->
+        <section id="find-tutor" class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-search"></i> Find a Peer Tutor</h2>
+                <p>Search for students in your area who excel in specific subjects.</p>
+            </div>
+
+            <!-- Search Filters -->
+            <div class="filters">
+                <select id="subjectFilter">
+                    <option value="">All Subjects</option>
+                    <option value="Math">Mathematics</option>
+                    <option value="Physics">Physics</option>
+                    <option value="English">English</option>
+                    <option value="Coding">Web Dev/Coding</option>
+                </select>
+                <button onclick="searchTutors()">Search</button>
+            </div>
+
+            <!-- Tutor Cards Grid -->
+            <div id="tutorGrid" class="grid">
+                <!-- Javascript will populate this -->
+            </div>
+        </section>
+
+        <!-- Add Tutor Form (To demonstrate functionality) -->
+        <section class="add-tutor-section">
+            <h3>Are you good at something? Join the network!</h3>
+            <form id="addTutorForm">
+                <input type="text" id="tutorName" placeholder="Your Name" required>
+                <input type="text" id="tutorSubject" placeholder="Subject (e.g. Math)" required>
+                <input type="text" id="tutorLocation" placeholder="Location" required>
+                <button type="submit">Join Network</button>
+            </form>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="container bg-light">
+            <div class="section-header">
+                <h2><i class="fas fa-book"></i> Free Study Resources</h2>
+                <p>Public libraries and community centers providing free Wi-Fi and books.</p>
+            </div>
+            <ul id="resourceList" class="resource-list">
+                <!-- Static Data -->
+                <li><strong>City Central Library:</strong> Main St, Downtown (Free Wifi)</li>
+                <li><strong>Youth Community Hall:</strong> 4th Block, North Campus (Study Groups)</li>
+                <li><strong>Rural Tech Hub:</strong> Village Square (Computer Access)</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2023 EduBridge Project. Built for SDG 4.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
